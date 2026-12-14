@@ -1,0 +1,45 @@
+name: Build Linux Desktop App
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "desktop/**"
+      - "supabase/seed.sql"
+      - ".github/workflows/build-linux-desktop.yml"
+
+jobs:
+  build-linux:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: desktop
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Verify seed extraction & TypeScript
+        run: |
+          npm run extract-seed
+          npm run typecheck
+
+      - name: Build Linux AppImage & .deb
+        run: npm run dist:linux
+
+      - name: Upload Linux installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: its-cybersecurity-reviewer-linux
+          path: |
+            desktop/release/*.AppImage
+            desktop/release/*.deb
+          if-no-files-found: error

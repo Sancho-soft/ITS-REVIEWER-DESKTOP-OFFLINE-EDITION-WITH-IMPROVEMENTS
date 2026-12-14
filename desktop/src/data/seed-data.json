@@ -1,0 +1,2513 @@
+{
+  "questions": [
+    {
+      "id": "q-1",
+      "itemNumber": 1,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "Which type of attack occurs when an attacker compromises a company's server to reroute a specific domain name to a fraudulent website?",
+      "options": [
+        "SQL Injection",
+        "Denial of Service",
+        "DNS Spoofing",
+        "Phishing"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-2",
+      "itemNumber": 2,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "What is the primary goal of a Denial of Service (DoS) attack?",
+      "options": [
+        "Steal sensitive information",
+        "Disrupt service availability",
+        "Increase network traffic",
+        "Compromise user credentials"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-3",
+      "itemNumber": 3,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "What is the aim of conducting an active reconnaissance attack during an internal penetration test?",
+      "options": [
+        "Execute a denial of service attack",
+        "Scan systems for vulnerabilities and identify weaknesses for attack",
+        "Gather information on user habits",
+        "Assess physical security"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-4",
+      "itemNumber": 4,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "Which protocol allows network administrators to monitor and manage network performance?",
+      "options": [
+        "HTTP",
+        "SNMP",
+        "FTP",
+        "TCP"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-5",
+      "itemNumber": 5,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "How is a \"security incident\" defined?",
+      "options": [
+        "An event that may indicate a potential breach of security",
+        "One that requires a firmware update",
+        "A user's failure to comply with security protocols",
+        "A situation leading to employee termination"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-6",
+      "itemNumber": 6,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "Which type of authentication factor is represented by a PIN number?",
+      "options": [
+        "Something you have",
+        "Something you know",
+        "Something you are",
+        "Something you do"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-7",
+      "itemNumber": 7,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "In the Cyber Kill Chain framework, what step involves obtaining or preparing a tool to deliver a malware payload?",
+      "options": [
+        "Delivery",
+        "Exploit",
+        "Weaponization",
+        "Installation"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-8",
+      "itemNumber": 8,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "Which category of cybersecurity measures involves implementing policies to avoid vulnerabilities?",
+      "options": [
+        "Preventive measures",
+        "Detective measures",
+        "Responsive measures",
+        "Recovery measures"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-9",
+      "itemNumber": 9,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "What type of attack involves substituting a source IP address to impersonate a legitimate system?",
+      "options": [
+        "ARP Spoofing",
+        "IP Spoofing",
+        "DNS Spoofing",
+        "Port Scanning"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-10",
+      "itemNumber": 10,
+      "category": "CYBERSECURITY FUNDAMENTALS",
+      "questionText": "What does the acronym VPN stand for?",
+      "options": [
+        "Variable Private Network",
+        "Virtual Public Network",
+        "Virtual Private Network",
+        "Vulnerable Private Network"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-11",
+      "itemNumber": 11,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What does the \"C\" in the CIA Triad stand for?",
+      "options": [
+        "Control",
+        "Confidentiality",
+        "Communication",
+        "Certification"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-12",
+      "itemNumber": 12,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What does confidentiality ensure?",
+      "options": [
+        "Data is always available",
+        "Data cannot be changed",
+        "Only authorized users can access information",
+        "All users have access to information"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-13",
+      "itemNumber": 13,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What does integrity protect?",
+      "options": [
+        "System availability",
+        "Accuracy and reliability of data",
+        "Network speed",
+        "User passwords only"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-14",
+      "itemNumber": 14,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What does availability mean in cybersecurity?",
+      "options": [
+        "Data is encrypted",
+        "Data is hidden",
+        "Systems and information are accessible when needed",
+        "Only administrators can access data"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-15",
+      "itemNumber": 15,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "Which of the following is an example of a confidentiality control?",
+      "options": [
+        "Backup generator",
+        "Access control",
+        "Load balancing",
+        "System redundancy"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-16",
+      "itemNumber": 16,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "Which of the following is an example of an integrity control?",
+      "options": [
+        "UPS",
+        "Firewall",
+        "Hashing",
+        "Backup power"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-17",
+      "itemNumber": 17,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "Which of the following primarily supports availability?",
+      "options": [
+        "Encryption",
+        "Password hashing",
+        "Redundant systems",
+        "Digital signatures"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-18",
+      "itemNumber": 18,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What is a vulnerability?",
+      "options": [
+        "An attacker",
+        "A weakness that can be exploited",
+        "A security policy",
+        "A backup"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-19",
+      "itemNumber": 19,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What is a threat?",
+      "options": [
+        "A potential cause of harm to a system",
+        "A security patch",
+        "A password",
+        "An encryption key"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-20",
+      "itemNumber": 20,
+      "category": "CIA TRIAD & RISK",
+      "questionText": "What is risk?",
+      "options": [
+        "A type of malware",
+        "The possibility that a threat will exploit a vulnerability and cause harm",
+        "A firewall rule",
+        "A network protocol"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-21",
+      "itemNumber": 21,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "Which attack overwhelms a system or service with excessive traffic?",
+      "options": [
+        "Phishing",
+        "Denial of Service",
+        "SQL Injection",
+        "Spoofing"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-22",
+      "itemNumber": 22,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What does DDoS stand for?",
+      "options": [
+        "Digital Denial of Security",
+        "Distributed Denial of Service",
+        "Direct Data Operating System",
+        "Distributed Data Security"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-23",
+      "itemNumber": 23,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is IP spoofing?",
+      "options": [
+        "Encrypting an IP address",
+        "Forging the source IP address of network packets",
+        "Blocking an IP address",
+        "Scanning IP addresses"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-24",
+      "itemNumber": 24,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is ARP spoofing?",
+      "options": [
+        "Modifying DNS records",
+        "Sending fraudulent ARP messages to associate an attacker's MAC address with an IP address",
+        "Encrypting ARP packets",
+        "Scanning TCP ports"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-25",
+      "itemNumber": 25,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "Which attack attempts to insert malicious SQL commands into an application?",
+      "options": [
+        "XSS",
+        "SQL Injection",
+        "Phishing",
+        "DoS"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-26",
+      "itemNumber": 26,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "Which attack injects malicious scripts into webpages?",
+      "options": [
+        "Cross-Site Scripting (XSS)",
+        "SQL Injection",
+        "DNS Spoofing",
+        "Brute Force"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-27",
+      "itemNumber": 27,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is phishing?",
+      "options": [
+        "Network monitoring",
+        "A fraudulent attempt to trick users into revealing information or performing an unsafe action",
+        "Data encryption",
+        "Port scanning"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-28",
+      "itemNumber": 28,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is spear phishing?",
+      "options": [
+        "Phishing sent randomly to millions of users",
+        "A targeted phishing attack against a specific person or organization",
+        "Phishing through a telephone",
+        "Phishing through DNS"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-29",
+      "itemNumber": 29,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is whaling?",
+      "options": [
+        "Wireless hacking",
+        "Phishing targeting high-level executives or important individuals",
+        "Password cracking",
+        "Network scanning"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-30",
+      "itemNumber": 30,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is ransomware?",
+      "options": [
+        "Software used to monitor networks",
+        "Malware that typically encrypts or blocks access to data and demands payment",
+        "A firewall",
+        "An authentication protocol"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-31",
+      "itemNumber": 31,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a Trojan?",
+      "options": [
+        "Malware disguised as legitimate software or a legitimate file",
+        "Malware that only attacks routers",
+        "A type of firewall",
+        "A security certificate"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-32",
+      "itemNumber": 32,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a worm?",
+      "options": [
+        "Malware requiring a user to manually copy it",
+        "Malware capable of self-replication and spreading",
+        "An encryption algorithm",
+        "A network protocol"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-33",
+      "itemNumber": 33,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is spyware?",
+      "options": [
+        "Software that improves network performance",
+        "Malware that secretly monitors or collects information",
+        "A backup application",
+        "An authentication system"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-34",
+      "itemNumber": 34,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a brute-force attack?",
+      "options": [
+        "Sending fraudulent DNS records",
+        "Repeatedly trying possible passwords or credentials",
+        "Encrypting a hard drive",
+        "Blocking network ports"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-35",
+      "itemNumber": 35,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a Man-in-the-Middle attack?",
+      "options": [
+        "Destroying a server",
+        "Intercepting communication between two parties",
+        "Encrypting a database",
+        "Blocking a website"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-36",
+      "itemNumber": 36,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a replay attack?",
+      "options": [
+        "Replaying a video",
+        "Reusing captured valid authentication or communication data",
+        "Restarting a server",
+        "Reinstalling an operating system"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-37",
+      "itemNumber": 37,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a zero-day vulnerability?",
+      "options": [
+        "A vulnerability that has existed for exactly zero days",
+        "A vulnerability unknown to the vendor or without an available official patch when exploited",
+        "A vulnerability that cannot be exploited",
+        "A vulnerability caused by expired passwords"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-38",
+      "itemNumber": 38,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a botnet?",
+      "options": [
+        "A network of firewalls",
+        "A network of compromised devices controlled by an attacker",
+        "A secure VPN network",
+        "A group of administrators"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-39",
+      "itemNumber": 39,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a keylogger?",
+      "options": [
+        "A tool for managing encryption keys",
+        "Software or hardware that records keystrokes",
+        "A firewall",
+        "A password manager"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-40",
+      "itemNumber": 40,
+      "category": "CYBERSECURITY ATTACKS",
+      "questionText": "What is a rootkit?",
+      "options": [
+        "Malware designed to maintain privileged access while hiding its presence",
+        "A network monitoring tool",
+        "An encryption protocol",
+        "A backup application"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-41",
+      "itemNumber": 41,
+      "category": "RECONNAISSANCE & PENETRATION TESTING",
+      "questionText": "What is reconnaissance?",
+      "options": [
+        "Gathering information about a target",
+        "Encrypting data",
+        "Restoring systems",
+        "Installing antivirus"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-42",
+      "itemNumber": 42,
+      "category": "RECONNAISSANCE & PENETRATION TESTING",
+      "questionText": "What is active reconnaissance?",
+      "options": [
+        "Gathering information without interacting with the target",
+        "Gathering information by directly interacting with the target",
+        "Destroying a target",
+        "Encrypting network traffic"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-43",
+      "itemNumber": 43,
+      "category": "RECONNAISSANCE & PENETRATION TESTING",
+      "questionText": "What is passive reconnaissance?",
+      "options": [
+        "Gathering information without directly interacting with the target",
+        "Attacking the target server",
+        "Installing malware",
+        "Performing a DoS attack"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-44",
+      "itemNumber": 44,
+      "category": "RECONNAISSANCE & PENETRATION TESTING",
+      "questionText": "What is penetration testing?",
+      "options": [
+        "Unauthorized hacking",
+        "Authorized testing designed to identify security weaknesses",
+        "Installing applications",
+        "Creating user accounts"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-45",
+      "itemNumber": 45,
+      "category": "RECONNAISSANCE & PENETRATION TESTING",
+      "questionText": "What is vulnerability scanning?",
+      "options": [
+        "Identifying known vulnerabilities in systems",
+        "Encrypting data",
+        "Creating passwords",
+        "Blocking all network ports"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-46",
+      "itemNumber": 46,
+      "category": "RECONNAISSANCE & PENETRATION TESTING",
+      "questionText": "What is a port scan used for?",
+      "options": [
+        "Encrypting network packets",
+        "Identifying open ports and services",
+        "Creating user accounts",
+        "Backing up files"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-47",
+      "itemNumber": 47,
+      "category": "CYBER KILL CHAIN",
+      "questionText": "What is the Cyber Kill Chain?",
+      "options": [
+        "A firewall configuration",
+        "A framework describing stages commonly involved in cyberattacks",
+        "An encryption algorithm",
+        "A password policy"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-48",
+      "itemNumber": 48,
+      "category": "CYBER KILL CHAIN",
+      "questionText": "Which is the first stage of the traditional Cyber Kill Chain?",
+      "options": [
+        "Reconnaissance",
+        "Delivery",
+        "Exploitation",
+        "Installation"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-49",
+      "itemNumber": 49,
+      "category": "CYBER KILL CHAIN",
+      "questionText": "Which Cyber Kill Chain stage involves preparing a malicious payload?",
+      "options": [
+        "Delivery",
+        "Weaponization",
+        "Installation",
+        "Recovery"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-50",
+      "itemNumber": 50,
+      "category": "CYBER KILL CHAIN",
+      "questionText": "Which stage involves sending the malicious payload to the target?",
+      "options": [
+        "Delivery",
+        "Exploitation",
+        "Installation",
+        "Command and Control"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-51",
+      "itemNumber": 51,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "Which is an example of \"something you know\"?",
+      "options": [
+        "Password",
+        "Fingerprint",
+        "Smart card",
+        "Security token"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-52",
+      "itemNumber": 52,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "Which is an example of \"something you have\"?",
+      "options": [
+        "Password",
+        "Fingerprint",
+        "Security token",
+        "PIN"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-53",
+      "itemNumber": 53,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "Which is an example of \"something you are\"?",
+      "options": [
+        "Password",
+        "PIN",
+        "Fingerprint",
+        "Smart card"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-54",
+      "itemNumber": 54,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What does MFA stand for?",
+      "options": [
+        "Multiple Firewall Access",
+        "Multi-Factor Authentication",
+        "Managed File Authentication",
+        "Multiple File Authorization"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-55",
+      "itemNumber": 55,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What is MFA?",
+      "options": [
+        "Using multiple passwords",
+        "Using two or more different authentication factors",
+        "Using multiple usernames",
+        "Using multiple firewalls"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-56",
+      "itemNumber": 56,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What is authentication?",
+      "options": [
+        "Verifying a user's identity",
+        "Determining what resources a user can access",
+        "Encrypting information",
+        "Backing up data"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-57",
+      "itemNumber": 57,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What is authorization?",
+      "options": [
+        "Verifying identity",
+        "Determining what an authenticated user is allowed to access",
+        "Encrypting passwords",
+        "Detecting malware"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-58",
+      "itemNumber": 58,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What is the principle of least privilege?",
+      "options": [
+        "Giving users unlimited access",
+        "Giving users only the minimum access required to perform their duties",
+        "Giving all users administrator access",
+        "Removing authentication"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-59",
+      "itemNumber": 59,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What does RBAC stand for?",
+      "options": [
+        "Remote-Based Access Control",
+        "Role-Based Access Control",
+        "Router-Based Access Control",
+        "Risk-Based Account Control"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-60",
+      "itemNumber": 60,
+      "category": "AUTHENTICATION & ACCESS CONTROL",
+      "questionText": "What is separation of duties?",
+      "options": [
+        "Giving one person complete control",
+        "Dividing critical responsibilities among multiple individuals",
+        "Removing access controls",
+        "Sharing passwords between employees"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-61",
+      "itemNumber": 61,
+      "category": "NETWORK SECURITY",
+      "questionText": "Which protocol is designed for network monitoring and management?",
+      "options": [
+        "FTP",
+        "HTTP",
+        "SNMP",
+        "SMTP"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-62",
+      "itemNumber": 62,
+      "category": "NETWORK SECURITY",
+      "questionText": "What does SNMP stand for?",
+      "options": [
+        "Simple Network Management Protocol",
+        "Secure Network Monitoring Protocol",
+        "System Network Management Process",
+        "Simple Network Monitoring Port"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-63",
+      "itemNumber": 63,
+      "category": "NETWORK SECURITY",
+      "questionText": "What device filters network traffic according to security rules?",
+      "options": [
+        "Switch",
+        "Firewall",
+        "Printer",
+        "Monitor"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-64",
+      "itemNumber": 64,
+      "category": "NETWORK SECURITY",
+      "questionText": "What does IDS stand for?",
+      "options": [
+        "Internet Detection Service",
+        "Intrusion Detection System",
+        "Internal Data Security",
+        "Internet Defense Server"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-65",
+      "itemNumber": 65,
+      "category": "NETWORK SECURITY",
+      "questionText": "What does IPS stand for?",
+      "options": [
+        "Intrusion Prevention System",
+        "Internet Protection Service",
+        "Internal Protection Server",
+        "Information Processing System"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-66",
+      "itemNumber": 66,
+      "category": "NETWORK SECURITY",
+      "questionText": "What is the primary difference between IDS and IPS?",
+      "options": [
+        "IDS detects and alerts, while IPS can detect and block malicious traffic",
+        "IDS encrypts while IPS decrypts",
+        "IDS stores data while IPS deletes data",
+        "They have exactly the same function"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-67",
+      "itemNumber": 67,
+      "category": "NETWORK SECURITY",
+      "questionText": "Which protocol provides secure web communication?",
+      "options": [
+        "HTTP",
+        "HTTPS",
+        "FTP",
+        "Telnet"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-68",
+      "itemNumber": 68,
+      "category": "NETWORK SECURITY",
+      "questionText": "What is the default port commonly associated with HTTPS?",
+      "options": [
+        "21",
+        "22",
+        "80",
+        "443"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-69",
+      "itemNumber": 69,
+      "category": "NETWORK SECURITY",
+      "questionText": "What is the default port commonly associated with HTTP?",
+      "options": [
+        "21",
+        "22",
+        "80",
+        "443"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-70",
+      "itemNumber": 70,
+      "category": "NETWORK SECURITY",
+      "questionText": "Which protocol is commonly used for secure remote administration?",
+      "options": [
+        "FTP",
+        "SSH",
+        "HTTP",
+        "SMTP"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-71",
+      "itemNumber": 71,
+      "category": "SECURITY CONTROLS",
+      "questionText": "What is a preventive control?",
+      "options": [
+        "A control designed to prevent an incident from occurring",
+        "A control that only investigates incidents",
+        "A backup",
+        "An incident report"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-72",
+      "itemNumber": 72,
+      "category": "SECURITY CONTROLS",
+      "questionText": "What is a detective control?",
+      "options": [
+        "A control that prevents every attack",
+        "A control designed to identify or detect security incidents",
+        "A password",
+        "A backup"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-73",
+      "itemNumber": 73,
+      "category": "SECURITY CONTROLS",
+      "questionText": "What is a corrective control?",
+      "options": [
+        "A control used to correct or mitigate problems after detection",
+        "A control used only to monitor traffic",
+        "A password policy",
+        "A network cable"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-74",
+      "itemNumber": 74,
+      "category": "SECURITY CONTROLS",
+      "questionText": "What is a deterrent control?",
+      "options": [
+        "A control that encrypts data",
+        "A control intended to discourage unwanted or malicious actions",
+        "A backup system",
+        "A vulnerability"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-75",
+      "itemNumber": 75,
+      "category": "SECURITY CONTROLS",
+      "questionText": "What is a compensating control?",
+      "options": [
+        "A replacement password",
+        "An alternative control used when the primary control cannot be implemented",
+        "A type of malware",
+        "A network protocol"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-76",
+      "itemNumber": 76,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What is encryption?",
+      "options": [
+        "Converting readable data into an encoded form to protect it",
+        "Deleting data",
+        "Copying data",
+        "Compressing files"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-77",
+      "itemNumber": 77,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What is decryption?",
+      "options": [
+        "Encrypting data twice",
+        "Converting encrypted data back into readable form",
+        "Deleting encryption keys",
+        "Compressing data"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-78",
+      "itemNumber": 78,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What does symmetric encryption use?",
+      "options": [
+        "The same shared key for encryption and decryption",
+        "Only a public key",
+        "No key",
+        "Three different passwords"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-79",
+      "itemNumber": 79,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What does asymmetric encryption use?",
+      "options": [
+        "One shared key",
+        "A public key and a private key",
+        "No keys",
+        "Only a password"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-80",
+      "itemNumber": 80,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What is hashing?",
+      "options": [
+        "Encrypting data with a public key",
+        "Converting data into a fixed-length hash value",
+        "Compressing a network",
+        "Backing up data"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-81",
+      "itemNumber": 81,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "Is cryptographic hashing normally reversible?",
+      "options": [
+        "Yes",
+        "No",
+        "Only with HTTPS",
+        "Only with a VPN"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-82",
+      "itemNumber": 82,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What is a digital signature primarily used to help provide?",
+      "options": [
+        "Increased storage capacity",
+        "Authenticity and integrity",
+        "Faster Internet speed",
+        "Data compression"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-83",
+      "itemNumber": 83,
+      "category": "CRYPTOGRAPHY",
+      "questionText": "What is a digital certificate?",
+      "options": [
+        "An electronic credential that associates an identity with a public key",
+        "A password",
+        "A firewall",
+        "A backup"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-84",
+      "itemNumber": 84,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does HIPAA stand for?",
+      "options": [
+        "Health Information Privacy and Protection Act",
+        "Health Insurance Portability and Accountability Act",
+        "Healthcare Internet Protection and Privacy Act",
+        "Health Information Processing and Authorization Act"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-85",
+      "itemNumber": 85,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "Which industry is primarily associated with HIPAA?",
+      "options": [
+        "Banking",
+        "Healthcare",
+        "Education",
+        "Manufacturing"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-86",
+      "itemNumber": 86,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What type of information does HIPAA primarily protect?",
+      "options": [
+        "Payment card information",
+        "Protected Health Information (PHI)",
+        "Student records",
+        "Government secrets"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-87",
+      "itemNumber": 87,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does FISMA stand for?",
+      "options": [
+        "Federal Information Security Modernization Act",
+        "Federal Internet Security Management Act",
+        "Federal Information Systems Management Association",
+        "Federal Internet Security Modernization Agency"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-88",
+      "itemNumber": 88,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What is a major purpose of FISMA?",
+      "options": [
+        "Protect payment cards",
+        "Require U.S. federal agencies to establish information security programs",
+        "Protect student records",
+        "Regulate healthcare providers"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-89",
+      "itemNumber": 89,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does GDPR stand for?",
+      "options": [
+        "General Government Data Regulation",
+        "General Data Protection Regulation",
+        "Global Data Privacy Rule",
+        "General Digital Protection Requirement"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-90",
+      "itemNumber": 90,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What is the primary focus of GDPR?",
+      "options": [
+        "Network performance",
+        "Privacy and protection of personal data",
+        "Payment card processing",
+        "Physical security"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-91",
+      "itemNumber": 91,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does PCI DSS stand for?",
+      "options": [
+        "Payment Card Information Data Security System",
+        "Payment Card Industry Data Security Standard",
+        "Payment Control Information Security Standard",
+        "Personal Card Industry Data Security System"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-92",
+      "itemNumber": 92,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What type of information does PCI DSS primarily protect?",
+      "options": [
+        "Healthcare information",
+        "Payment card data",
+        "Student records",
+        "Government documents"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-93",
+      "itemNumber": 93,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does SOX stand for?",
+      "options": [
+        "Security Operations Act",
+        "Sarbanes-Oxley Act",
+        "System Operations Exchange",
+        "Security Organization Act"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-94",
+      "itemNumber": 94,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What is a major focus of SOX?",
+      "options": [
+        "Healthcare privacy",
+        "Payment card security",
+        "Corporate financial reporting and internal controls",
+        "Student privacy"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-95",
+      "itemNumber": 95,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does GLBA stand for?",
+      "options": [
+        "Government Legal Banking Act",
+        "Gramm-Leach-Bliley Act",
+        "General Legal Banking Agreement",
+        "Global Lending Business Act"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-96",
+      "itemNumber": 96,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What type of information does GLBA focus on protecting?",
+      "options": [
+        "Medical records",
+        "Nonpublic personal financial information",
+        "Student records",
+        "Government intelligence"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-97",
+      "itemNumber": 97,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does FERPA stand for?",
+      "options": [
+        "Federal Education Records Protection Act",
+        "Family Educational Rights and Privacy Act",
+        "Family Education Regulation and Privacy Act",
+        "Federal Educational Rights Protection Agreement"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-98",
+      "itemNumber": 98,
+      "category": "LAWS & REGULATIONS",
+      "questionText": "What does FERPA primarily protect?",
+      "options": [
+        "Financial information",
+        "Healthcare information",
+        "Student education records",
+        "Payment card information"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-99",
+      "itemNumber": 99,
+      "category": "ORGANIZATIONS & FRAMEWORKS",
+      "questionText": "What does NIST stand for?",
+      "options": [
+        "National Internet Security Technology",
+        "National Institute of Standards and Technology",
+        "National Information Security Team",
+        "Network Institute for Security Technology"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-100",
+      "itemNumber": 100,
+      "category": "ORGANIZATIONS & FRAMEWORKS",
+      "questionText": "What is the NIST Cybersecurity Framework primarily designed to help organizations do?",
+      "options": [
+        "Increase Internet speed",
+        "Replace antivirus software",
+        "Manage and reduce cybersecurity risk",
+        "Create payment cards"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-101",
+      "itemNumber": 101,
+      "category": "MACOS SECURITY",
+      "questionText": "A security administrator wants to prevent unauthorized users from accessing data stored on a Mac if the device is stolen. Which macOS security feature should be enabled?",
+      "options": [
+        "Time Machine",
+        "FileVault",
+        "Finder",
+        "Activity Monitor"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-102",
+      "itemNumber": 102,
+      "category": "MACOS SECURITY",
+      "questionText": "A technician suspects that a malicious application is consuming excessive CPU and memory on a Mac. Which tool should be used to investigate the running processes?",
+      "options": [
+        "Finder",
+        "Disk Utility",
+        "Activity Monitor",
+        "Time Machine"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-103",
+      "itemNumber": 103,
+      "category": "MACOS SECURITY",
+      "questionText": "A user needs to investigate a network connection and execute security commands directly on a Mac. Which utility should the administrator use?",
+      "options": [
+        "Finder",
+        "Terminal",
+        "Disk Utility",
+        "Time Machine"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-104",
+      "itemNumber": 104,
+      "category": "MACOS SECURITY",
+      "questionText": "A security technician wants to determine the directory they are currently working in from macOS Terminal. Which command should be used?",
+      "options": [
+        "ls",
+        "pwd",
+        "cd",
+        "mkdir"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-105",
+      "itemNumber": 105,
+      "category": "MACOS SECURITY",
+      "questionText": "An administrator wants to see hidden and visible files in a directory while investigating suspicious files on a Mac. Which command is appropriate?",
+      "options": [
+        "pwd",
+        "ls",
+        "cd",
+        "mkdir"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-106",
+      "itemNumber": 106,
+      "category": "MACOS SECURITY",
+      "questionText": "A technician needs to navigate to /Users/Admin/Documents while investigating a suspicious file. Which command should be used?",
+      "options": [
+        "ls /Users/Admin/Documents",
+        "cd /Users/Admin/Documents",
+        "pwd /Users/Admin/Documents",
+        "mkdir /Users/Admin/Documents"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-107",
+      "itemNumber": 107,
+      "category": "MACOS SECURITY",
+      "questionText": "A Mac is suspected of having unauthorized software running in the background. Which macOS utility would provide the most useful information about currently running applications and processes?",
+      "options": [
+        "Finder",
+        "Time Machine",
+        "Activity Monitor",
+        "Disk Utility"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-108",
+      "itemNumber": 108,
+      "category": "MACOS SECURITY",
+      "questionText": "A company wants to automatically maintain backups of important files on its Mac workstations. Which macOS feature is most appropriate?",
+      "options": [
+        "FileVault",
+        "Time Machine",
+        "Terminal",
+        "Finder"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-109",
+      "itemNumber": 109,
+      "category": "MACOS SECURITY",
+      "questionText": "A security administrator wants to examine or manage disk partitions on a Mac before securely reinstalling the operating system. Which utility should be used?",
+      "options": [
+        "Activity Monitor",
+        "Disk Utility",
+        "Finder",
+        "Time Machine"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-110",
+      "itemNumber": 110,
+      "category": "MACOS SECURITY",
+      "questionText": "A company-issued Mac is lost. The administrator's primary concern is preventing someone who obtains the device from reading the stored corporate files. Which protection provides the strongest direct defense for the stored data?",
+      "options": [
+        "Time Machine",
+        "FileVault encryption",
+        "Activity Monitor",
+        "Finder permissions only"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-111",
+      "itemNumber": 111,
+      "category": "LINUX SECURITY",
+      "questionText": "A Linux administrator needs to determine the current working directory while investigating a suspicious script. Which command should be used?",
+      "options": [
+        "ls",
+        "pwd",
+        "cd",
+        "cat"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-112",
+      "itemNumber": 112,
+      "category": "LINUX SECURITY",
+      "questionText": "A security analyst wants to examine the files contained in a directory during a malware investigation. Which command should be used?",
+      "options": [
+        "ls",
+        "pwd",
+        "cd",
+        "chmod"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-113",
+      "itemNumber": 113,
+      "category": "LINUX SECURITY",
+      "questionText": "An administrator needs to move into /var/log to examine system logs. Which command should be used?",
+      "options": [
+        "ls /var/log",
+        "cd /var/log",
+        "pwd /var/log",
+        "rm /var/log"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-114",
+      "itemNumber": 114,
+      "category": "LINUX SECURITY",
+      "questionText": "A Linux administrator wants to create a directory named security_logs. Which command should be used?",
+      "options": [
+        "touch security_logs",
+        "mkdir security_logs",
+        "cd security_logs",
+        "ls security_logs"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-115",
+      "itemNumber": 115,
+      "category": "LINUX SECURITY",
+      "questionText": "During an investigation, a technician wants to create an empty file named incident.txt for notes. Which command should be used?",
+      "options": [
+        "mkdir incident.txt",
+        "touch incident.txt",
+        "cat incident.txt",
+        "pwd incident.txt"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-116",
+      "itemNumber": 116,
+      "category": "LINUX SECURITY",
+      "questionText": "A security administrator needs to make a copy of a suspicious log file before analyzing it. Which command should be used?",
+      "options": [
+        "mv",
+        "cp",
+        "rm",
+        "chmod"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-117",
+      "itemNumber": 117,
+      "category": "LINUX SECURITY",
+      "questionText": "An administrator wants to rename oldlog.txt to incident.txt without creating a second copy. Which command is appropriate?",
+      "options": [
+        "cp oldlog.txt incident.txt",
+        "mv oldlog.txt incident.txt",
+        "rm oldlog.txt",
+        "touch incident.txt"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-118",
+      "itemNumber": 118,
+      "category": "LINUX SECURITY",
+      "questionText": "A Linux administrator needs to remove a malicious file after confirming that it is no longer required. Which command can be used?",
+      "options": [
+        "cp",
+        "mv",
+        "rm",
+        "pwd"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-119",
+      "itemNumber": 119,
+      "category": "LINUX SECURITY",
+      "questionText": "A security analyst wants to read the contents of a Linux log file directly from the command line. Which command is appropriate?",
+      "options": [
+        "ls",
+        "pwd",
+        "cat",
+        "mkdir"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-120",
+      "itemNumber": 120,
+      "category": "LINUX SECURITY",
+      "questionText": "A security analyst needs to search a large log file for every occurrence of the word failed. Which command is most appropriate?",
+      "options": [
+        "cat",
+        "grep",
+        "mkdir",
+        "chmod"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-121",
+      "itemNumber": 121,
+      "category": "LINUX SECURITY",
+      "questionText": "A Linux administrator suspects that an unauthorized process is running. Which command can be used to display currently running processes?",
+      "options": [
+        "pwd",
+        "grep",
+        "ps",
+        "mkdir"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-122",
+      "itemNumber": 122,
+      "category": "LINUX SECURITY",
+      "questionText": "A security technician wants a continuously updating view of processes and resource usage while investigating a compromised Linux server. Which command is most appropriate?",
+      "options": [
+        "pwd",
+        "top",
+        "touch",
+        "cat"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-123",
+      "itemNumber": 123,
+      "category": "LINUX SECURITY",
+      "questionText": "An administrator discovers that a sensitive script can be modified by unauthorized users. Which command can be used to change its Linux permissions?",
+      "options": [
+        "chown",
+        "chmod",
+        "grep",
+        "ps"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-124",
+      "itemNumber": 124,
+      "category": "LINUX SECURITY",
+      "questionText": "A file containing sensitive security information is owned by the wrong Linux account. Which command should be used to change its ownership?",
+      "options": [
+        "chmod",
+        "chown",
+        "grep",
+        "touch"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-125",
+      "itemNumber": 125,
+      "category": "LINUX SECURITY",
+      "questionText": "A Linux server administrator wants to ensure that only the appropriate account can execute a security script. Which security mechanism should be reviewed first?",
+      "options": [
+        "DNS",
+        "DHCP",
+        "File permissions",
+        "HTTP"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-126",
+      "itemNumber": 126,
+      "category": "LINUX SECURITY",
+      "questionText": "During a security investigation, an administrator needs the highest level of privileges available on a Linux system to perform an authorized administrative task. Which account is traditionally associated with this privilege level?",
+      "options": [
+        "Guest",
+        "User",
+        "root",
+        "Operator"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-127",
+      "itemNumber": 127,
+      "category": "LINUX SECURITY",
+      "questionText": "A security administrator wants to locate suspicious references to an IP address inside multiple Linux log files. Which command would be particularly useful?",
+      "options": [
+        "mkdir",
+        "pwd",
+        "grep",
+        "touch"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-128",
+      "itemNumber": 128,
+      "category": "LINUX SECURITY",
+      "questionText": "An administrator discovers that a user has unnecessary write permissions on a critical configuration file. What should the administrator do?",
+      "options": [
+        "Give the user administrator privileges",
+        "Modify the file permissions to follow least privilege",
+        "Delete the configuration file",
+        "Disable the entire server"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-129",
+      "itemNumber": 129,
+      "category": "LINUX SECURITY",
+      "questionText": "A Linux server is compromised, and the administrator wants to identify processes that may be consuming abnormal amounts of CPU. Which tool is most useful for real-time observation?",
+      "options": [
+        "mkdir",
+        "touch",
+        "top",
+        "pwd"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-130",
+      "itemNumber": 130,
+      "category": "LINUX SECURITY",
+      "questionText": "A security analyst needs to preserve a suspicious file before performing further analysis. Which approach is most appropriate?",
+      "options": [
+        "Immediately delete it",
+        "Make a controlled copy and preserve the original",
+        "Rename it and overwrite the original",
+        "Change its contents"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-131",
+      "itemNumber": 131,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A company wants all domain users to follow a minimum password length requirement. Which Windows feature should the administrator use to centrally enforce the policy?",
+      "options": [
+        "Task Manager",
+        "Device Manager",
+        "Group Policy",
+        "Disk Management"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-132",
+      "itemNumber": 132,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "An administrator wants to force a Windows workstation to immediately retrieve and apply updated domain Group Policy settings. Which command should be used?",
+      "options": [
+        "gpresult",
+        "gpupdate /force",
+        "ipconfig /renew",
+        "netstat /update"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-133",
+      "itemNumber": 133,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A user reports that a security setting configured by the administrator does not appear to be applied. Which command can help determine the Group Policy settings currently applied to the user or computer?",
+      "options": [
+        "gpupdate /force",
+        "gpresult /r",
+        "ipconfig /all",
+        "net user"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-134",
+      "itemNumber": 134,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A company wants to centrally configure account lockout settings for domain users. Which technology should the administrator use?",
+      "options": [
+        "DNS",
+        "DHCP",
+        "Group Policy",
+        "FTP"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-135",
+      "itemNumber": 135,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "An organization wants to prevent users from using weak passwords throughout the Windows domain. Which configuration is most appropriate?",
+      "options": [
+        "Disable DNS",
+        "Configure password policies through Group Policy",
+        "Disable DHCP",
+        "Enable file sharing"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-136",
+      "itemNumber": 136,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A security administrator wants to apply a specific security configuration to multiple computers in an organizational unit instead of configuring each workstation manually. What should be used?",
+      "options": [
+        "Local Notepad",
+        "Device Manager",
+        "Group Policy Object",
+        "Task Scheduler"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-137",
+      "itemNumber": 137,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A Windows administrator wants to centrally control security settings for computers belonging to a department. Which Group Policy target is most appropriate?",
+      "options": [
+        "Individual application",
+        "Organizational Unit containing the computers",
+        "Internet browser history",
+        "Local printer"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-138",
+      "itemNumber": 138,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A company wants to prevent unauthorized users from changing certain Windows security settings on corporate computers. Which technology provides centralized enforcement?",
+      "options": [
+        "FTP",
+        "DNS",
+        "Group Policy",
+        "Telnet"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-139",
+      "itemNumber": 139,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "An administrator changes a domain security policy but does not want to wait for the normal policy refresh interval. What should the administrator do?",
+      "options": [
+        "Restart the Internet",
+        "Run gpupdate /force",
+        "Delete the user account",
+        "Disable the firewall"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-140",
+      "itemNumber": 140,
+      "category": "GROUP POLICY / GPO",
+      "questionText": "A security technician needs to determine which Group Policy settings are actually affecting a particular workstation. Which command is most useful?",
+      "options": [
+        "gpupdate",
+        "gpresult /r",
+        "ping",
+        "tracert"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-141",
+      "itemNumber": 141,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "A company has hundreds of employees and wants users to authenticate centrally instead of maintaining separate local accounts on every workstation. What should be deployed?",
+      "options": [
+        "Workgroup",
+        "Active Directory Domain Services",
+        "FTP Server",
+        "Standalone DHCP"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-142",
+      "itemNumber": 142,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "A user attempts to log in to a domain-joined workstation using their company account. Which server infrastructure normally authenticates the user's domain credentials?",
+      "options": [
+        "DHCP server",
+        "DNS cache",
+        "Domain Controller",
+        "File server"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-143",
+      "itemNumber": 143,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "An administrator needs to create a new employee account that will be used to access domain resources. Where should the account normally be created?",
+      "options": [
+        "Local computer only",
+        "Active Directory",
+        "Router configuration",
+        "BIOS"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-144",
+      "itemNumber": 144,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "A company wants employees in the Accounting department to receive access to the same shared resources without assigning permissions individually to every user. What should the administrator create and use?",
+      "options": [
+        "Individual computer accounts",
+        "Security group",
+        "DNS zone",
+        "DHCP scope"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-145",
+      "itemNumber": 145,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "An employee leaves the company. What is the most appropriate immediate Active Directory action to prevent the employee from using their domain credentials?",
+      "options": [
+        "Delete the DNS server",
+        "Disable the user's Active Directory account",
+        "Restart all domain controllers",
+        "Disable DHCP"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-146",
+      "itemNumber": 146,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "A new employee joins the IT department and needs access to resources assigned to the IT group. Which approach follows centralized access management best practices?",
+      "options": [
+        "Give the employee Domain Administrator rights",
+        "Add the user to the appropriate security group",
+        "Share another employee's password",
+        "Create a local administrator account"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-147",
+      "itemNumber": 147,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "An administrator wants to organize users and computers according to departments so that specific policies can be applied to them. Which Active Directory structure is appropriate?",
+      "options": [
+        "DNS record",
+        "Organizational Unit (OU)",
+        "MAC address",
+        "IP subnet only"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-148",
+      "itemNumber": 148,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "A company wants all computers in the Sales department to automatically receive a particular security configuration. The computers are already organized into an Active Directory OU. What should the administrator configure?",
+      "options": [
+        "Individual BIOS settings",
+        "DHCP reservation",
+        "Group Policy linked to the OU",
+        "MAC filtering"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-149",
+      "itemNumber": 149,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "A user can authenticate to the domain but receives \"Access Denied\" when attempting to access a departmental folder. Which concept should the administrator investigate first?",
+      "options": [
+        "Authentication only",
+        "Authorization and permissions",
+        "DHCP",
+        "DNS caching"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-150",
+      "itemNumber": 150,
+      "category": "ACTIVE DIRECTORY DOMAIN SERVICES",
+      "questionText": "An organization wants centralized management of users, computers, groups, authentication, and security policies across its Windows domain. Which combination provides this capability?",
+      "options": [
+        "DHCP and FTP",
+        "DNS and HTTP",
+        "Active Directory Domain Services and Group Policy",
+        "Telnet and SMTP"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-151",
+      "itemNumber": 151,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "Which of the following is the primary purpose of the Diamond Model of Intrusion Analysis?",
+      "options": [
+        "To design database systems",
+        "To analyze cyber intrusions and relationships among their key elements",
+        "To configure network devices",
+        "To improve computer hardware performance"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-152",
+      "itemNumber": 152,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "Which of the following represents the four core elements of the Diamond Model?",
+      "options": [
+        "Threat, Risk, Security, and Recovery",
+        "Detection, Prevention, Response, and Recovery",
+        "Adversary, Capability, Infrastructure, and Victim",
+        "People, Process, Technology, and Data"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-153",
+      "itemNumber": 153,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A cybersecurity analyst identifies a criminal group responsible for launching a ransomware attack. Which Diamond Model element does the group represent?",
+      "options": [
+        "Victim",
+        "Infrastructure",
+        "Adversary",
+        "Capability"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-154",
+      "itemNumber": 154,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "An attacker uses ransomware to encrypt files on a company's server. Which Diamond Model element does the ransomware represent?",
+      "options": [
+        "Capability",
+        "Victim",
+        "Adversary",
+        "Infrastructure"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-155",
+      "itemNumber": 155,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A compromised web server is used to distribute malware to a target organization. Which Diamond Model element does the server represent?",
+      "options": [
+        "Victim",
+        "Capability",
+        "Adversary",
+        "Infrastructure"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-156",
+      "itemNumber": 156,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A university's student information system is targeted and compromised by an attacker. Which element represents the targeted system?",
+      "options": [
+        "Infrastructure",
+        "Victim",
+        "Capability",
+        "Adversary"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-157",
+      "itemNumber": 157,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "An attacker sends phishing emails containing malicious attachments to infect employee computers. Which element describes the attacker's tools and techniques?",
+      "options": [
+        "Capability",
+        "Victim",
+        "Infrastructure",
+        "Adversary"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-158",
+      "itemNumber": 158,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "Investigators discover an IP address used by an attacker to communicate with infected computers. If the address supports the attacker's operations, which element does it represent?",
+      "options": [
+        "Victim",
+        "Capability",
+        "Infrastructure",
+        "Adversary"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-159",
+      "itemNumber": 159,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A security team identifies the attacker, the malware, the command-and-control server, and the affected organization. What does this demonstrate?",
+      "options": [
+        "Only the victim has been identified",
+        "Only the infrastructure has been identified",
+        "The attack has been completely prevented",
+        "All four core elements of the Diamond Model have been identified"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-160",
+      "itemNumber": 160,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "Investigators discover that the same malicious server was used to attack several organizations. How can the Diamond Model help?",
+      "options": [
+        "By identifying relationships that may connect the separate incidents",
+        "By automatically recovering all compromised files",
+        "By guaranteeing the attacker's identity",
+        "By eliminating the need for evidence collection"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-161",
+      "itemNumber": 161,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "Which of the following is an example of an adversary in a cyberattack?",
+      "options": [
+        "A company's database server",
+        "A cybercriminal group conducting an attack",
+        "A ransomware executable file",
+        "An employee's compromised laptop"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-162",
+      "itemNumber": 162,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A security analyst examines malware samples, phishing techniques, and exploited software vulnerabilities used in an intrusion. Which Diamond Model element is the primary focus?",
+      "options": [
+        "Victim",
+        "Infrastructure",
+        "Capability",
+        "Adversary"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-163",
+      "itemNumber": 163,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A company discovers that attackers used a malicious website to deliver malware. Which element should investigators examine to understand how the attack was supported?",
+      "options": [
+        "Victim",
+        "Infrastructure",
+        "Capability only",
+        "Employee productivity"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-164",
+      "itemNumber": 164,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "What is an important benefit of using the Diamond Model during threat intelligence analysis?",
+      "options": [
+        "It automatically removes every malware infection",
+        "It replaces all security monitoring systems",
+        "It guarantees that future attacks will not occur",
+        "It helps analysts connect adversaries, capabilities, infrastructure, and victims"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-165",
+      "itemNumber": 165,
+      "category": "DIAMOND MODEL OF INTRUSION ANALYSIS",
+      "questionText": "A security team discovers that a previously identified attacker is using a new malware tool against another organization. Which approach is most appropriate?",
+      "options": [
+        "Ignore the incident because the attacker is already known",
+        "Focus only on the victim's computer hardware",
+        "Analyze the new capability and its relationship to the attacker and other intrusion elements",
+        "Immediately delete all security logs"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-166",
+      "itemNumber": 166,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "What does SOAR stand for in cybersecurity?",
+      "options": [
+        "Security Operations and Recovery",
+        "Security Orchestration, Automation, and Response",
+        "System Organization and Analysis Reporting",
+        "Security Operations and Risk"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-167",
+      "itemNumber": 167,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "What is the primary purpose of a SOAR platform?",
+      "options": [
+        "To replace computer hardware",
+        "To develop websites and mobile applications",
+        "To integrate security tools, automate workflows, and coordinate incident response",
+        "To eliminate the need for security policies"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-168",
+      "itemNumber": 168,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A security team receives hundreds of alerts daily. A SOAR platform automatically gathers related information and organizes alerts into cases. Which benefit does this demonstrate?",
+      "options": [
+        "Improved efficiency through automated security workflows",
+        "Increased manual workload",
+        "Elimination of all cybersecurity threats",
+        "Replacement of network infrastructure"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-169",
+      "itemNumber": 169,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A SOAR platform automatically checks a suspicious file's hash against a threat intelligence database. Which SOAR capability is demonstrated?",
+      "options": [
+        "Manual reporting",
+        "Hardware monitoring",
+        "Database normalization",
+        "Automation"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-170",
+      "itemNumber": 170,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A SIEM detects multiple failed login attempts and sends an alert to a SOAR platform. The platform collects authentication logs and checks recent user activity. What is the main benefit?",
+      "options": [
+        "It increases the storage capacity of the server",
+        "It reduces manual investigation by automating information gathering",
+        "It guarantees that the alert is harmless",
+        "It prevents all future unauthorized logins"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-171",
+      "itemNumber": 171,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A SOAR workflow identifies a confirmed malicious IP address and instructs an integrated firewall to block it. Which activity is being performed?",
+      "options": [
+        "Database administration",
+        "Manual data entry",
+        "Automated incident response",
+        "Network cable installation"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-172",
+      "itemNumber": 172,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "What is a SOAR playbook?",
+      "options": [
+        "A list of computer hardware components",
+        "A document containing employee passwords",
+        "A predefined workflow that specifies actions for handling a security event",
+        "A diagram showing physical network connections"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-173",
+      "itemNumber": 173,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A SOAR platform connects a SIEM, endpoint detection system, threat intelligence service, and firewall so they can work together. Which capability does this demonstrate?",
+      "options": [
+        "Data compression",
+        "Orchestration",
+        "File formatting",
+        "Virtual memory management"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-174",
+      "itemNumber": 174,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "Why should an organization establish conditions before allowing SOAR to automatically disable user accounts?",
+      "options": [
+        "To increase the number of alerts",
+        "To eliminate audit records",
+        "To disable every employee account",
+        "To reduce incorrect actions and avoid disrupting legitimate users"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-175",
+      "itemNumber": 175,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A security analyst configures a SOAR playbook to collect endpoint logs whenever a malware alert is received. What is the primary purpose of this action?",
+      "options": [
+        "To automate repetitive investigation tasks",
+        "To remove the need for endpoint protection",
+        "To increase the number of manual tasks",
+        "To disable security monitoring"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-176",
+      "itemNumber": 176,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "Which of the following best describes the relationship between SIEM and SOAR?",
+      "options": [
+        "SIEM and SOAR are exactly the same technology",
+        "SOAR is used only for database backups",
+        "SIEM collects and analyzes security events, while SOAR can coordinate and automate responses to alerts",
+        "SIEM replaces all incident response procedures"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-177",
+      "itemNumber": 177,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A company uses SOAR to investigate suspicious emails by extracting URLs, checking file hashes, and querying threat intelligence services. What is the main advantage?",
+      "options": [
+        "It guarantees that all emails are safe",
+        "It speeds up investigations by automating repetitive analysis steps",
+        "It removes the need for security analysts",
+        "It prevents employees from receiving any email"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-178",
+      "itemNumber": 178,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "A SOAR playbook automatically isolates a workstation after an endpoint security tool confirms a serious malware infection. What is the main objective?",
+      "options": [
+        "To improve the workstation's display resolution",
+        "To increase network bandwidth",
+        "To delete every file on the network",
+        "To contain the threat and limit its spread"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-179",
+      "itemNumber": 179,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "Which of the following is a potential risk of poorly configured SOAR automation?",
+      "options": [
+        "All security alerts become accurate",
+        "Every incident is resolved successfully",
+        "Legitimate accounts or systems may be disrupted by incorrect automated actions",
+        "Security logs are always complete"
+      ],
+      "correctOptionIndex": 2
+    },
+    {
+      "id": "q-180",
+      "itemNumber": 180,
+      "category": "SOAR & SECURITY AUTOMATION",
+      "questionText": "After a cyberattack, a security team reviews the SOAR playbook and updates its response steps based on lessons learned. What is the purpose of this activity?",
+      "options": [
+        "To eliminate all future security incidents",
+        "To improve future incident response and workflow effectiveness",
+        "To remove the need for threat intelligence",
+        "To stop collecting security logs"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-181",
+      "itemNumber": 181,
+      "category": "ALERT CLASSIFICATION & DETECTION",
+      "questionText": "A security system flags a legitimate application as malware, even though the application is safe. How should this result be classified?",
+      "options": [
+        "True Positive",
+        "False Positive",
+        "True Negative",
+        "False Negative"
+      ],
+      "correctOptionIndex": 1
+    },
+    {
+      "id": "q-182",
+      "itemNumber": 182,
+      "category": "ALERT CLASSIFICATION & DETECTION",
+      "questionText": "An antivirus system correctly identifies a malicious file as malware. What type of result does this represent?",
+      "options": [
+        "True Positive",
+        "False Positive",
+        "True Negative",
+        "False Negative"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-183",
+      "itemNumber": 183,
+      "category": "ALERT CLASSIFICATION & DETECTION",
+      "questionText": "A security monitoring system does not detect malware that is actually present on a computer. How should this result be classified?",
+      "options": [
+        "True Positive",
+        "False Positive",
+        "True Negative",
+        "False Negative"
+      ],
+      "correctOptionIndex": 3
+    },
+    {
+      "id": "q-184",
+      "itemNumber": 184,
+      "category": "ALERT CLASSIFICATION & DETECTION",
+      "questionText": "A firewall correctly identifies and blocks a malicious connection as a threat. Which classification best describes this result?",
+      "options": [
+        "True Positive",
+        "False Positive",
+        "True Negative",
+        "False Negative"
+      ],
+      "correctOptionIndex": 0
+    },
+    {
+      "id": "q-185",
+      "itemNumber": 185,
+      "category": "ALERT CLASSIFICATION & DETECTION",
+      "questionText": "A security system scans a clean computer, finds no malware, and correctly reports that no threat is present. What type of result does this represent?",
+      "options": [
+        "True Positive",
+        "False Positive",
+        "True Negative",
+        "False Negative"
+      ],
+      "correctOptionIndex": 2
+    }
+  ],
+  "terms": [
+    {
+      "id": "t-1",
+      "term": "SOX",
+      "fullName": "Sarbanes-Oxley Act",
+      "purpose": "Corporate financial reporting and internal controls"
+    },
+    {
+      "id": "t-2",
+      "term": "FISMA",
+      "fullName": "Federal Information Security Modernization Act",
+      "purpose": "Security of U.S. federal government information systems"
+    },
+    {
+      "id": "t-3",
+      "term": "HIPAA",
+      "fullName": "Health Insurance Portability and Accountability Act",
+      "purpose": "Protection of healthcare information"
+    },
+    {
+      "id": "t-4",
+      "term": "GDPR",
+      "fullName": "General Data Protection Regulation",
+      "purpose": "Protection and privacy of personal data"
+    },
+    {
+      "id": "t-5",
+      "term": "PCI DSS",
+      "fullName": "Payment Card Industry Data Security Standard",
+      "purpose": "Security of payment card information"
+    },
+    {
+      "id": "t-6",
+      "term": "GLBA",
+      "fullName": "Gramm-Leach-Bliley Act",
+      "purpose": "Protection of customers' financial information"
+    },
+    {
+      "id": "t-7",
+      "term": "FERPA",
+      "fullName": "Family Educational Rights and Privacy Act",
+      "purpose": "Protection of student education records"
+    },
+    {
+      "id": "t-8",
+      "term": "COPPA",
+      "fullName": "Children's Online Privacy Protection Act",
+      "purpose": "Privacy of children under 13 online"
+    },
+    {
+      "id": "t-9",
+      "term": "CCPA",
+      "fullName": "California Consumer Privacy Act",
+      "purpose": "Privacy and rights concerning personal information"
+    },
+    {
+      "id": "t-10",
+      "term": "NIST CSF",
+      "fullName": "NIST Cybersecurity Framework",
+      "purpose": "Managing and reducing cybersecurity risk"
+    },
+    {
+      "id": "t-11",
+      "term": "NIST SP 800-53",
+      "fullName": "Security and Privacy Controls for Information Systems and Organizations",
+      "purpose": "Security and privacy controls"
+    },
+    {
+      "id": "t-12",
+      "term": "ISO/IEC 27001",
+      "fullName": "Information Security Management System Standard",
+      "purpose": "Information security management"
+    },
+    {
+      "id": "t-13",
+      "term": "CIS Controls",
+      "fullName": "Center for Internet Security Controls",
+      "purpose": "Prioritized cybersecurity best practices"
+    },
+    {
+      "id": "t-14",
+      "term": "CISA",
+      "fullName": "Cybersecurity and Infrastructure Security Agency",
+      "purpose": "U.S. cybersecurity and critical infrastructure protection"
+    },
+    {
+      "id": "t-15",
+      "term": "NIST",
+      "fullName": "National Institute of Standards and Technology",
+      "purpose": "Develops cybersecurity standards and guidance"
+    },
+    {
+      "id": "t-16",
+      "term": "COBIT",
+      "fullName": "Control Objectives for Information and Related Technologies",
+      "purpose": "IT governance and management"
+    },
+    {
+      "id": "t-17",
+      "term": "ITIL",
+      "fullName": "Information Technology Infrastructure Library",
+      "purpose": "IT service management"
+    }
+  ]
+}
